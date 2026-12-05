@@ -1,0 +1,8 @@
+{
+  "name": "kinox",
+  "image": "mcr.microsoft.com/devcontainers/javascript-node:22",
+  "postCreateCommand": "cd kinox && npm install",
+  "postAttachCommand": "cd kinox && npm run dev",
+  "forwardPorts": [3003],
+  "portsAttributes": { "3003": { "label": "kinox", "onAutoForward": "openBrowser" } }
+}

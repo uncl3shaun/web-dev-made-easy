@@ -1,0 +1,11 @@
+{
+  "name": "webdev-case-easy",
+  "private": true,
+  "description": "kinox, орнатусыз нұсқа. түбірден: npm install, кейін npm start",
+  "scripts": {
+    "postinstall": "npm --prefix kinox install",
+    "start": "npm --prefix kinox start",
+    "dev": "npm --prefix kinox run dev",
+    "db": "npm --prefix kinox run db"
+  }
+}

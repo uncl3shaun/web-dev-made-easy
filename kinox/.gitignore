@@ -1,0 +1,6 @@
+node_modules/
+data/
+data-broken-*/
+.node/
+node.zip
+node-tmp/
